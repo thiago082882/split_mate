@@ -1,0 +1,4 @@
+# Scripts precisam manter o final de linha de cada plataforma
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary

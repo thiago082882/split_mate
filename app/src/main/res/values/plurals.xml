@@ -1,0 +1,10 @@
+<resources>
+    <plurals name="people_count">
+        <item quantity="one">%d pessoa</item>
+        <item quantity="other">%d pessoas</item>
+    </plurals>
+    <plurals name="expanded_divided_by">
+        <item quantity="one">Dividido por %d pessoa</item>
+        <item quantity="other">Dividido por %d pessoas</item>
+    </plurals>
+</resources>

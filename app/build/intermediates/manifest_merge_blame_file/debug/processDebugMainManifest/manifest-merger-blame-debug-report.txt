@@ -1,0 +1,513 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.splitmate"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="36" />
+10
+11    <uses-permission android:name="android.permission.CAMERA" />
+11-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:4:5-65
+11-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:4:22-62
+12    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+12-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:5:5-77
+12-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:5:22-74
+13
+14    <uses-feature
+14-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:6:5-85
+15        android:name="android.hardware.camera"
+15-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:6:19-57
+16        android:required="false" />
+16-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:6:58-82
+17
+18    <permission
+18-->[androidx.core:core:1.13.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\17b879b4b26b68f6009375d65b77249b\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+19        android:name="com.splitmate.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+19-->[androidx.core:core:1.13.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\17b879b4b26b68f6009375d65b77249b\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+20        android:protectionLevel="signature" />
+20-->[androidx.core:core:1.13.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\17b879b4b26b68f6009375d65b77249b\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+21
+22    <uses-permission android:name="com.splitmate.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" /> <!-- To store the heap dumps and leak analysis results. -->
+22-->[androidx.core:core:1.13.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\17b879b4b26b68f6009375d65b77249b\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+22-->[androidx.core:core:1.13.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\17b879b4b26b68f6009375d65b77249b\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+23    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+23-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:25:5-80
+23-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:25:22-77
+24    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" /> <!-- Although the *SdkVersion is captured in gradle build files, this is required for non gradle builds -->
+24-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:26:5-81
+24-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:26:22-78
+25    <!-- <uses-sdk android:minSdkVersion="14"/> -->
+26    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+26-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\6921b60c4ca621006b102d3e46da878b\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:25:5-79
+26-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\6921b60c4ca621006b102d3e46da878b\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:25:22-76
+27    <uses-permission android:name="android.permission.INTERNET" />
+27-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\6921b60c4ca621006b102d3e46da878b\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:26:5-67
+27-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\6921b60c4ca621006b102d3e46da878b\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:26:22-64
+28
+29    <application
+29-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:8:5-58:19
+30        android:name="com.splitmate.SplitMateApp"
+30-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:9:9-37
+31        android:allowBackup="true"
+31-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:10:9-35
+32        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+32-->[androidx.core:core:1.13.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\17b879b4b26b68f6009375d65b77249b\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+33        android:dataExtractionRules="@xml/data_extraction_rules"
+33-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:11:9-65
+34        android:debuggable="true"
+35        android:extractNativeLibs="false"
+36        android:fullBackupContent="@xml/backup_rules"
+36-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:12:9-54
+37        android:icon="@mipmap/ic_launcher"
+37-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:13:9-43
+38        android:label="@string/app_name"
+38-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:14:9-41
+39        android:roundIcon="@mipmap/ic_launcher_round"
+39-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:15:9-54
+40        android:supportsRtl="true"
+40-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:16:9-35
+41        android:testOnly="true"
+42        android:theme="@style/Theme.SplitMate" >
+42-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:17:9-47
+43        <activity
+43-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:19:9-48:20
+44            android:name="com.splitmate.MainActivity"
+44-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:20:13-41
+45            android:exported="true"
+45-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:21:13-36
+46            android:launchMode="singleTop"
+46-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:22:13-43
+47            android:theme="@style/Theme.SplitMate"
+47-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:23:13-51
+48            android:windowSoftInputMode="adjustResize" >
+48-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:24:13-55
+49
+50            <!-- Launcher -->
+51            <intent-filter>
+51-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:27:13-30:29
+52                <action android:name="android.intent.action.MAIN" />
+52-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:28:17-69
+52-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:28:25-66
+53
+54                <category android:name="android.intent.category.LAUNCHER" />
+54-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:29:17-77
+54-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:29:27-74
+55            </intent-filter>
+56
+57            <!-- Deep-link: splitmate://detail/{id} -->
+58            <intent-filter android:autoVerify="false" >
+58-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:33:13-38:29
+58-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:33:28-54
+59                <action android:name="android.intent.action.VIEW" />
+59-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:34:17-69
+59-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:34:25-66
+60
+61                <category android:name="android.intent.category.DEFAULT" />
+61-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:35:17-76
+61-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:35:27-73
+62                <category android:name="android.intent.category.BROWSABLE" />
+62-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:36:17-78
+62-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:36:27-75
+63
+64                <data
+64-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:37:17-74
+65                    android:host="detail"
+65-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:37:50-71
+66                    android:scheme="splitmate" />
+66-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:37:23-49
+67            </intent-filter>
+68
+69            <!-- Deep-link: splitmate://notifications -->
+70            <intent-filter android:autoVerify="false" >
+70-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:41:13-46:29
+70-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:41:28-54
+71                <action android:name="android.intent.action.VIEW" />
+71-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:34:17-69
+71-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:34:25-66
+72
+73                <category android:name="android.intent.category.DEFAULT" />
+73-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:35:17-76
+73-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:35:27-73
+74                <category android:name="android.intent.category.BROWSABLE" />
+74-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:36:17-78
+74-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:36:27-75
+75
+76                <data
+76-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:37:17-74
+77                    android:host="notifications"
+77-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:37:50-71
+78                    android:scheme="splitmate" />
+78-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:37:23-49
+79            </intent-filter>
+80        </activity>
+81
+82        <provider
+83            android:name="androidx.core.content.FileProvider"
+83-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:50:13-62
+84            android:authorities="com.splitmate.provider"
+84-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:51:13-60
+85            android:exported="false"
+85-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:52:13-37
+86            android:grantUriPermissions="true" >
+86-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:53:13-47
+87            <meta-data
+87-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:54:13-56:54
+88                android:name="android.support.FILE_PROVIDER_PATHS"
+88-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:55:17-67
+89                android:resource="@xml/file_paths" />
+89-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:56:17-51
+90        </provider>
+91
+92        <service
+92-->[androidx.camera:camera-camera2:1.3.4] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\112d25b0502dae70278e95bc117e2a1d\transformed\camera-camera2-1.3.4\AndroidManifest.xml:24:9-33:19
+93            android:name="androidx.camera.core.impl.MetadataHolderService"
+93-->[androidx.camera:camera-camera2:1.3.4] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\112d25b0502dae70278e95bc117e2a1d\transformed\camera-camera2-1.3.4\AndroidManifest.xml:25:13-75
+94            android:enabled="false"
+94-->[androidx.camera:camera-camera2:1.3.4] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\112d25b0502dae70278e95bc117e2a1d\transformed\camera-camera2-1.3.4\AndroidManifest.xml:26:13-36
+95            android:exported="false" >
+95-->[androidx.camera:camera-camera2:1.3.4] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\112d25b0502dae70278e95bc117e2a1d\transformed\camera-camera2-1.3.4\AndroidManifest.xml:27:13-37
+96            <meta-data
+96-->[androidx.camera:camera-camera2:1.3.4] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\112d25b0502dae70278e95bc117e2a1d\transformed\camera-camera2-1.3.4\AndroidManifest.xml:30:13-32:89
+97                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+97-->[androidx.camera:camera-camera2:1.3.4] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\112d25b0502dae70278e95bc117e2a1d\transformed\camera-camera2-1.3.4\AndroidManifest.xml:31:17-103
+98                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+98-->[androidx.camera:camera-camera2:1.3.4] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\112d25b0502dae70278e95bc117e2a1d\transformed\camera-camera2-1.3.4\AndroidManifest.xml:32:17-86
+99        </service>
+100        <service
+100-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\aac56d1eca5b77e0ec738d323dcb292d\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:9:9-15:19
+101            android:name="com.google.mlkit.common.internal.MlKitComponentDiscoveryService"
+101-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\aac56d1eca5b77e0ec738d323dcb292d\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:10:13-91
+102            android:directBootAware="true"
+102-->[com.google.mlkit:common:18.11.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\9ad42eeee7a9f2cebe130ceed6bf262f\transformed\common-18.11.0\AndroidManifest.xml:17:13-43
+103            android:exported="false" >
+103-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\aac56d1eca5b77e0ec738d323dcb292d\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:11:13-37
+104            <meta-data
+104-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\aac56d1eca5b77e0ec738d323dcb292d\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:12:13-14:85
+105                android:name="com.google.firebase.components:com.google.mlkit.vision.barcode.internal.BarcodeRegistrar"
+105-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\aac56d1eca5b77e0ec738d323dcb292d\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:13:17-120
+106                android:value="com.google.firebase.components.ComponentRegistrar" />
+106-->[com.google.android.gms:play-services-mlkit-barcode-scanning:18.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\aac56d1eca5b77e0ec738d323dcb292d\transformed\play-services-mlkit-barcode-scanning-18.3.1\AndroidManifest.xml:14:17-82
+107            <meta-data
+107-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\a17ccd42f91a7e9e8e35b70f16c2b966\transformed\play-services-mlkit-text-recognition-common-19.0.0\AndroidManifest.xml:12:13-14:85
+108                android:name="com.google.firebase.components:com.google.mlkit.vision.text.internal.TextRegistrar"
+108-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\a17ccd42f91a7e9e8e35b70f16c2b966\transformed\play-services-mlkit-text-recognition-common-19.0.0\AndroidManifest.xml:13:17-114
+109                android:value="com.google.firebase.components.ComponentRegistrar" />
+109-->[com.google.android.gms:play-services-mlkit-text-recognition-common:19.0.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\a17ccd42f91a7e9e8e35b70f16c2b966\transformed\play-services-mlkit-text-recognition-common-19.0.0\AndroidManifest.xml:14:17-82
+110            <meta-data
+110-->[com.google.mlkit:vision-common:17.3.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\29fb95d1719a55acaf5482446663721c\transformed\vision-common-17.3.0\AndroidManifest.xml:12:13-14:85
+111                android:name="com.google.firebase.components:com.google.mlkit.vision.common.internal.VisionCommonRegistrar"
+111-->[com.google.mlkit:vision-common:17.3.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\29fb95d1719a55acaf5482446663721c\transformed\vision-common-17.3.0\AndroidManifest.xml:13:17-124
+112                android:value="com.google.firebase.components.ComponentRegistrar" />
+112-->[com.google.mlkit:vision-common:17.3.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\29fb95d1719a55acaf5482446663721c\transformed\vision-common-17.3.0\AndroidManifest.xml:14:17-82
+113            <meta-data
+113-->[com.google.mlkit:common:18.11.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\9ad42eeee7a9f2cebe130ceed6bf262f\transformed\common-18.11.0\AndroidManifest.xml:20:13-22:85
+114                android:name="com.google.firebase.components:com.google.mlkit.common.internal.CommonComponentRegistrar"
+114-->[com.google.mlkit:common:18.11.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\9ad42eeee7a9f2cebe130ceed6bf262f\transformed\common-18.11.0\AndroidManifest.xml:21:17-120
+115                android:value="com.google.firebase.components.ComponentRegistrar" />
+115-->[com.google.mlkit:common:18.11.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\9ad42eeee7a9f2cebe130ceed6bf262f\transformed\common-18.11.0\AndroidManifest.xml:22:17-82
+116        </service>
+117
+118        <provider
+118-->[com.google.mlkit:common:18.11.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\9ad42eeee7a9f2cebe130ceed6bf262f\transformed\common-18.11.0\AndroidManifest.xml:9:9-13:38
+119            android:name="com.google.mlkit.common.internal.MlKitInitProvider"
+119-->[com.google.mlkit:common:18.11.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\9ad42eeee7a9f2cebe130ceed6bf262f\transformed\common-18.11.0\AndroidManifest.xml:10:13-78
+120            android:authorities="com.splitmate.mlkitinitprovider"
+120-->[com.google.mlkit:common:18.11.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\9ad42eeee7a9f2cebe130ceed6bf262f\transformed\common-18.11.0\AndroidManifest.xml:11:13-69
+121            android:exported="false"
+121-->[com.google.mlkit:common:18.11.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\9ad42eeee7a9f2cebe130ceed6bf262f\transformed\common-18.11.0\AndroidManifest.xml:12:13-37
+122            android:initOrder="99" />
+122-->[com.google.mlkit:common:18.11.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\9ad42eeee7a9f2cebe130ceed6bf262f\transformed\common-18.11.0\AndroidManifest.xml:13:13-35
+123
+124        <activity
+124-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\921748785aeb6d6ce08bf341ee93c3e3\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+125            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+125-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\921748785aeb6d6ce08bf341ee93c3e3\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+126            android:exported="false"
+126-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\921748785aeb6d6ce08bf341ee93c3e3\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+127            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+127-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\921748785aeb6d6ce08bf341ee93c3e3\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+128
+129        <meta-data
+129-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\fa9dd8c61a175be0f0e55f9b50f0ee1b\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+130            android:name="com.google.android.gms.version"
+130-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\fa9dd8c61a175be0f0e55f9b50f0ee1b\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+131            android:value="@integer/google_play_services_version" />
+131-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\fa9dd8c61a175be0f0e55f9b50f0ee1b\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+132
+133        <activity
+133-->[androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\1774e969522f6d4edf704fcacb9ca587\transformed\ui-tooling-release\AndroidManifest.xml:23:9-25:39
+134            android:name="androidx.compose.ui.tooling.PreviewActivity"
+134-->[androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\1774e969522f6d4edf704fcacb9ca587\transformed\ui-tooling-release\AndroidManifest.xml:24:13-71
+135            android:exported="true" />
+135-->[androidx.compose.ui:ui-tooling-android:1.7.5] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\1774e969522f6d4edf704fcacb9ca587\transformed\ui-tooling-release\AndroidManifest.xml:25:13-36
+136        <activity
+136-->[androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\082d73bc33f268c71f7902e659d14cff\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:23:9-25:39
+137            android:name="androidx.activity.ComponentActivity"
+137-->[androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\082d73bc33f268c71f7902e659d14cff\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:24:13-63
+138            android:exported="true" />
+138-->[androidx.compose.ui:ui-test-manifest:1.7.5] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\082d73bc33f268c71f7902e659d14cff\transformed\ui-test-manifest-1.7.5\AndroidManifest.xml:25:13-36
+139
+140        <provider
+140-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\04f388b6a38fa4d64dd11d1b37840f39\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+141            android:name="androidx.startup.InitializationProvider"
+141-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\04f388b6a38fa4d64dd11d1b37840f39\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+142            android:authorities="com.splitmate.androidx-startup"
+142-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\04f388b6a38fa4d64dd11d1b37840f39\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+143            android:exported="false" >
+143-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\04f388b6a38fa4d64dd11d1b37840f39\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+144            <meta-data
+144-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\04f388b6a38fa4d64dd11d1b37840f39\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+145                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+145-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\04f388b6a38fa4d64dd11d1b37840f39\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+146                android:value="androidx.startup" />
+146-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\04f388b6a38fa4d64dd11d1b37840f39\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+147            <meta-data
+147-->[androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\c0e651bf76d3446605670991de0fea0f\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:29:13-31:52
+148                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+148-->[androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\c0e651bf76d3446605670991de0fea0f\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:30:17-78
+149                android:value="androidx.startup" />
+149-->[androidx.lifecycle:lifecycle-process:2.8.3] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\c0e651bf76d3446605670991de0fea0f\transformed\lifecycle-process-2.8.3\AndroidManifest.xml:31:17-49
+150            <meta-data
+150-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7820307837d855ef12453cd9b5c10d9a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+151                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+151-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7820307837d855ef12453cd9b5c10d9a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+152                android:value="androidx.startup" />
+152-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7820307837d855ef12453cd9b5c10d9a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+153        </provider>
+154
+155        <service
+155-->[androidx.room:room-runtime:2.6.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\ef1c5053dd54d46036ae291c9bc8f45c\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+156            android:name="androidx.room.MultiInstanceInvalidationService"
+156-->[androidx.room:room-runtime:2.6.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\ef1c5053dd54d46036ae291c9bc8f45c\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+157            android:directBootAware="true"
+157-->[androidx.room:room-runtime:2.6.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\ef1c5053dd54d46036ae291c9bc8f45c\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+158            android:exported="false" />
+158-->[androidx.room:room-runtime:2.6.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\ef1c5053dd54d46036ae291c9bc8f45c\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+159
+160        <provider
+160-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:32:9-40:20
+161            android:name="leakcanary.internal.LeakCanaryFileProvider"
+161-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:33:13-70
+162            android:authorities="com.squareup.leakcanary.fileprovider.com.splitmate"
+162-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:34:13-88
+163            android:exported="false"
+163-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:35:13-37
+164            android:grantUriPermissions="true" >
+164-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:36:13-47
+165            <meta-data
+165-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:54:13-56:54
+166                android:name="android.support.FILE_PROVIDER_PATHS"
+166-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:55:17-67
+167                android:resource="@xml/leak_canary_file_paths" />
+167-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:56:17-51
+168        </provider>
+169
+170        <activity
+170-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:42:9-73:20
+171            android:name="leakcanary.internal.activity.LeakActivity"
+171-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:43:13-69
+172            android:exported="true"
+172-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:44:13-36
+173            android:icon="@mipmap/leak_canary_icon"
+173-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:45:13-52
+174            android:label="@string/leak_canary_display_activity_label"
+174-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:46:13-71
+175            android:taskAffinity="com.squareup.leakcanary.com.splitmate"
+175-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:47:13-76
+176            android:theme="@style/leak_canary_LeakCanary.Base" >
+176-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:48:13-63
+177            <intent-filter android:label="@string/leak_canary_import_hprof_file" >
+177-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:49:13-72:29
+177-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:49:28-81
+178                <action android:name="android.intent.action.VIEW" />
+178-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:34:17-69
+178-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:34:25-66
+179
+180                <category android:name="android.intent.category.DEFAULT" />
+180-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:35:17-76
+180-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:35:27-73
+181                <category android:name="android.intent.category.BROWSABLE" />
+181-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:36:17-78
+181-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:36:27-75
+182
+183                <data android:scheme="file" />
+183-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:37:17-74
+183-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:37:23-49
+184                <data android:scheme="content" />
+184-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:37:17-74
+184-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:37:23-49
+185                <data android:mimeType="*/*" />
+185-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:37:17-74
+186                <data android:host="*" />
+186-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:37:17-74
+186-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:37:50-71
+187                <data android:pathPattern=".*\\.hprof" />
+187-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:37:17-74
+188                <data android:pathPattern=".*\\..*\\.hprof" />
+188-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:37:17-74
+189                <data android:pathPattern=".*\\..*\\..*\\.hprof" />
+189-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:37:17-74
+190                <data android:pathPattern=".*\\..*\\..*\\..*\\.hprof" />
+190-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:37:17-74
+191                <data android:pathPattern=".*\\..*\\..*\\..*\\..*\\.hprof" />
+191-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:37:17-74
+192                <data android:pathPattern=".*\\..*\\..*\\..*\\..*\\..*\\.hprof" />
+192-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:37:17-74
+193                <data android:pathPattern=".*\\..*\\..*\\..*\\..*\\..*\\..*\\.hprof" />
+193-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:37:17-74
+194                <!--
+195            Since hprof isn't a standard MIME type, we have to declare such patterns.
+196            Most file providers will generate URIs including their own package name,
+197            which contains `.` characters that must be explicitly escaped in pathPattern.
+198            @see https://stackoverflow.com/a/31028507/703646
+199                -->
+200            </intent-filter>
+201        </activity>
+202
+203        <activity-alias
+203-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:75:9-92:26
+204            android:name="leakcanary.internal.activity.LeakLauncherActivity"
+204-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:76:13-77
+205            android:banner="@drawable/leak_canary_tv_icon"
+205-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:77:13-59
+206            android:enabled="@bool/leak_canary_add_launcher_icon"
+206-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:78:13-66
+207            android:exported="true"
+207-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:79:13-36
+208            android:icon="@mipmap/leak_canary_icon"
+208-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:80:13-52
+209            android:label="@string/leak_canary_display_activity_label"
+209-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:81:13-71
+210            android:targetActivity="leakcanary.internal.activity.LeakActivity"
+210-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:82:13-79
+211            android:taskAffinity="com.squareup.leakcanary.com.splitmate"
+211-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:83:13-76
+212            android:theme="@style/leak_canary_LeakCanary.Base" >
+212-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:84:13-63
+213            <intent-filter>
+213-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:85:13-91:29
+214                <action android:name="android.intent.action.MAIN" />
+214-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:28:17-69
+214-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:28:25-66
+215
+216                <category android:name="android.intent.category.LAUNCHER" />
+216-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:29:17-77
+216-->C:\Users\Thiago\AndroidStudioProjects\split_mate\app\src\main\AndroidManifest.xml:29:27-74
+217                <!-- Android TV launcher intent -->
+218                <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+218-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:90:17-86
+218-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:90:27-83
+219            </intent-filter>
+220        </activity-alias>
+221
+222        <activity
+222-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:94:9-100:68
+223            android:name="leakcanary.internal.RequestPermissionActivity"
+223-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:95:13-73
+224            android:excludeFromRecents="true"
+224-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:96:13-46
+225            android:icon="@mipmap/leak_canary_icon"
+225-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:97:13-52
+226            android:label="@string/leak_canary_storage_permission_activity_label"
+226-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:98:13-82
+227            android:taskAffinity="com.squareup.leakcanary.com.splitmate"
+227-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:99:13-76
+228            android:theme="@style/leak_canary_Theme.Transparent" />
+228-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:100:13-65
+229
+230        <receiver android:name="leakcanary.internal.NotificationReceiver" />
+230-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:102:9-77
+230-->[com.squareup.leakcanary:leakcanary-android-core:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\59f82febc4591bd69a0ca8ca21aed081\transformed\leakcanary-android-core-2.14\AndroidManifest.xml:102:19-74
+231
+232        <provider
+232-->[com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\6f41ac10e1de9092fe0aed6ee2d5e7de\transformed\leakcanary-object-watcher-android-2.14\AndroidManifest.xml:8:9-12:40
+233            android:name="leakcanary.internal.MainProcessAppWatcherInstaller"
+233-->[com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\6f41ac10e1de9092fe0aed6ee2d5e7de\transformed\leakcanary-object-watcher-android-2.14\AndroidManifest.xml:9:13-78
+234            android:authorities="com.splitmate.leakcanary-installer"
+234-->[com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\6f41ac10e1de9092fe0aed6ee2d5e7de\transformed\leakcanary-object-watcher-android-2.14\AndroidManifest.xml:10:13-72
+235            android:enabled="@bool/leak_canary_watcher_auto_install"
+235-->[com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\6f41ac10e1de9092fe0aed6ee2d5e7de\transformed\leakcanary-object-watcher-android-2.14\AndroidManifest.xml:11:13-69
+236            android:exported="false" />
+236-->[com.squareup.leakcanary:leakcanary-object-watcher-android:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\6f41ac10e1de9092fe0aed6ee2d5e7de\transformed\leakcanary-object-watcher-android-2.14\AndroidManifest.xml:12:13-37
+237        <provider
+237-->[com.squareup.leakcanary:plumber-android:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7c4f420caa418698a2ef4212e71519c1\transformed\plumber-android-2.14\AndroidManifest.xml:8:9-12:40
+238            android:name="leakcanary.internal.PlumberInstaller"
+238-->[com.squareup.leakcanary:plumber-android:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7c4f420caa418698a2ef4212e71519c1\transformed\plumber-android-2.14\AndroidManifest.xml:9:13-64
+239            android:authorities="com.splitmate.plumber-installer"
+239-->[com.squareup.leakcanary:plumber-android:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7c4f420caa418698a2ef4212e71519c1\transformed\plumber-android-2.14\AndroidManifest.xml:10:13-69
+240            android:enabled="@bool/leak_canary_plumber_auto_install"
+240-->[com.squareup.leakcanary:plumber-android:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7c4f420caa418698a2ef4212e71519c1\transformed\plumber-android-2.14\AndroidManifest.xml:11:13-69
+241            android:exported="false" />
+241-->[com.squareup.leakcanary:plumber-android:2.14] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7c4f420caa418698a2ef4212e71519c1\transformed\plumber-android-2.14\AndroidManifest.xml:12:13-37
+242
+243        <service
+243-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\6921b60c4ca621006b102d3e46da878b\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:29:9-35:19
+244            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
+244-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\6921b60c4ca621006b102d3e46da878b\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:30:13-103
+245            android:exported="false" >
+245-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\6921b60c4ca621006b102d3e46da878b\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:31:13-37
+246            <meta-data
+246-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\6921b60c4ca621006b102d3e46da878b\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:32:13-34:39
+247                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
+247-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\6921b60c4ca621006b102d3e46da878b\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:33:17-94
+248                android:value="cct" />
+248-->[com.google.android.datatransport:transport-backend-cct:2.3.3] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\6921b60c4ca621006b102d3e46da878b\transformed\transport-backend-cct-2.3.3\AndroidManifest.xml:34:17-36
+249        </service>
+250        <service
+250-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\52afa820fa58d3e3e4a9c3c6d0490389\transformed\transport-runtime-2.2.6\AndroidManifest.xml:26:9-30:19
+251            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"
+251-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\52afa820fa58d3e3e4a9c3c6d0490389\transformed\transport-runtime-2.2.6\AndroidManifest.xml:27:13-117
+252            android:exported="false"
+252-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\52afa820fa58d3e3e4a9c3c6d0490389\transformed\transport-runtime-2.2.6\AndroidManifest.xml:28:13-37
+253            android:permission="android.permission.BIND_JOB_SERVICE" >
+253-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\52afa820fa58d3e3e4a9c3c6d0490389\transformed\transport-runtime-2.2.6\AndroidManifest.xml:29:13-69
+254        </service>
+255
+256        <receiver
+256-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\52afa820fa58d3e3e4a9c3c6d0490389\transformed\transport-runtime-2.2.6\AndroidManifest.xml:32:9-34:40
+257            android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"
+257-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\52afa820fa58d3e3e4a9c3c6d0490389\transformed\transport-runtime-2.2.6\AndroidManifest.xml:33:13-132
+258            android:exported="false" />
+258-->[com.google.android.datatransport:transport-runtime:2.2.6] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\52afa820fa58d3e3e4a9c3c6d0490389\transformed\transport-runtime-2.2.6\AndroidManifest.xml:34:13-37
+259        <receiver
+259-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7820307837d855ef12453cd9b5c10d9a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+260            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+260-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7820307837d855ef12453cd9b5c10d9a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+261            android:directBootAware="false"
+261-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7820307837d855ef12453cd9b5c10d9a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+262            android:enabled="true"
+262-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7820307837d855ef12453cd9b5c10d9a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+263            android:exported="true"
+263-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7820307837d855ef12453cd9b5c10d9a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+264            android:permission="android.permission.DUMP" >
+264-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7820307837d855ef12453cd9b5c10d9a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+265            <intent-filter>
+265-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7820307837d855ef12453cd9b5c10d9a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+266                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+266-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7820307837d855ef12453cd9b5c10d9a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+266-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7820307837d855ef12453cd9b5c10d9a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+267            </intent-filter>
+268            <intent-filter>
+268-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7820307837d855ef12453cd9b5c10d9a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+269                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+269-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7820307837d855ef12453cd9b5c10d9a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+269-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7820307837d855ef12453cd9b5c10d9a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+270            </intent-filter>
+271            <intent-filter>
+271-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7820307837d855ef12453cd9b5c10d9a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+272                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+272-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7820307837d855ef12453cd9b5c10d9a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+272-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7820307837d855ef12453cd9b5c10d9a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+273            </intent-filter>
+274            <intent-filter>
+274-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7820307837d855ef12453cd9b5c10d9a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+275                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+275-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7820307837d855ef12453cd9b5c10d9a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+275-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Thiago\.gradle\caches\8.11.1\transforms\7820307837d855ef12453cd9b5c10d9a\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+276            </intent-filter>
+277        </receiver>
+278    </application>
+279
+280</manifest>
